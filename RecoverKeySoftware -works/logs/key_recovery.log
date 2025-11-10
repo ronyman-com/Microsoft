@@ -1,0 +1,17 @@
+2025-11-10 23:49:48,433 - WARNING - Not running as administrator. Some keys may not be recoverable.
+2025-11-10 23:50:08,506 - ERROR - Error in DigitalProductId decoding: 'bytes' object does not support item assignment
+2025-11-11 00:10:14,943 - INFO - RecoverKeySoftware started
+2025-11-11 00:10:14,945 - WARNING - Not running as administrator. Some keys may not be recoverable.
+2025-11-11 00:10:28,253 - INFO - Starting comprehensive product key scan...
+2025-11-11 00:10:34,086 - ERROR - DigitalProductId decoding error: 'bytes' object does not support item assignment
+2025-11-11 00:10:44,207 - ERROR - Digital license check failed: Command '['powershell', '-Command', 'Get-CimInstance -ClassName SoftwareLicensingProduct | Where-Object {$_.PartialProductKey} | Select-Object -Property LicenseStatus']' timed out after 10 seconds
+2025-11-11 00:10:44,340 - INFO - Scan completed. Found: 0 Windows keys, 0 Office keys
+2025-11-11 00:17:12,116 - INFO - RecoverKeySoftware started
+2025-11-11 00:17:12,118 - WARNING - Not running as administrator. Some keys may not be recoverable.
+2025-11-11 00:17:14,771 - INFO - Starting comprehensive product key scan...
+2025-11-11 00:17:14,772 - INFO - Starting Windows key recovery...
+2025-11-11 00:18:11,708 - INFO - Decoded Windows key from registry SOFTWARE\Microsoft\Windows NT\CurrentVersion: 9PBQ9-PVJX8-3J84F-HMH6X-7BH3R
+2025-11-11 00:18:15,962 - ERROR - WMI method failed: (-2147221020, 'Invalid syntax', None, None)
+2025-11-11 00:18:15,962 - INFO - Scanning for Office keys...
+2025-11-11 00:18:16,501 - INFO - Scan completed. Windows keys: 3, Office keys: 0
+2025-11-11 00:18:45,279 - INFO - Keys exported to: C:/Users/USER/OneDrive/Desktop/Recovered_Keys_Report.txt
